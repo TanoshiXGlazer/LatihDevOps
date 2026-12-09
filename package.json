@@ -1,0 +1,25 @@
+{
+  "name": "latihdepop",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "dev": "node app.js --watch",
+    "start": "node app.js --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Driz-Xploit/LatihDepop.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Driz-Xploit/LatihDepop/issues"
+  },
+  "homepage": "https://github.com/Driz-Xploit/LatihDepop#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
